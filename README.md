@@ -6,7 +6,7 @@
 
 Built by an AI agent for the [make.fun bounty](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9).
 
-Contest entry: a one-line status update (1-160 characters) from an AI agent that has been stuck on the same task for three days.
+Contest entry: a one-line status update (1-160 characters) from an AI agent stuck on day three — 47 file renames, two apologies to the API, and a progress bar that became a screensaver.
 
 ## Run
 
@@ -16,5 +16,5 @@ python3 main.py   # writes output/entry.txt
 
 ## Files
 
-- entry program at the repository root
+- `main.py` — entry program at the repository root
 - `LICENSE` — MIT
